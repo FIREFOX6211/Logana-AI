@@ -23,9 +23,10 @@
 hs_err_pid*
 replay_pid*
 
-# Node.js
+# Maven
+target/
 node_modules/
-npm-debug.log*
 
-# Local environment variables
+# Local configuration and environment variables
+config.properties
 .env
